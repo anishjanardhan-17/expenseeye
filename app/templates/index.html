@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ExpenseEye</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>ExpenseEye</h1>
+    <p>Upload receipts, view insights, and chat with your AI assistant.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Upload Receipt</h2>
+      <form id="uploadForm">
+        <input type="file" id="receiptFile" accept="image/*" required />
+        <button type="submit">Upload</button>
+      </form>
+      <pre id="uploadResult"></pre>
+    </section>
+
+    <section class="card">
+      <h2>Summary</h2>
+      <div id="summary"></div>
+    </section>
+
+    <section class="card">
+      <h2>Category Breakdown</h2>
+      <canvas id="catChart" width="400" height="200"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>Monthly Trends</h2>
+      <canvas id="trendChart" width="400" height="200"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>Forecast</h2>
+      <div id="forecast"></div>
+    </section>
+
+    <section class="card">
+      <h2>Receipts</h2>
+      <ul id="receipts"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Chatbot</h2>
+      <div id="chat">
+        <div id="chatHistory"></div>
+        <form id="chatForm">
+          <input type="text" id="chatInput" placeholder="Ask about your expenses..." required />
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
